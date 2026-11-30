@@ -20,7 +20,7 @@
 #define CONFIG_SYS_MMC_ENV_DEV		0
 
 #undef CONFIG_BOOTCOMMAND
-#define CONFIG_BOOTCOMMAND RKIMG_BOOTCOMMAND
+#define CONFIG_BOOTCOMMAND "setenv devtype mmc; setenv devnum 1; sysboot mmc 1:2 any 0x08000000 /extlinux/extlinux.conf"
 
 #endif
 #endif
