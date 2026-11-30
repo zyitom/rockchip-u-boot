@@ -1,0 +1,12 @@
+Orange Pi 5 RT SD boot
+
+The baseline is rockchip-linux/u-boot at 1c535d65b8509f388d09e49fb6961f49fda35a1d.
+The Orange Pi board DTS derives from orangepi-xunlong/u-boot-orangepi at
+3d9c7c633d564c04d892ef72daffc4827a8900dd. The imported DTS and defconfig
+are the adapted BSP copies. Their SHA-256 before this branch's RT settings are
+
+afe08d12f76334cd827761498a2464c61f242c11d5f2b0998b7bd7e6a3e222ec  rk3588s-orangepi-5.dts
+c47a337a2fd947de0d87cd682e61cae656c0752ffc55f2f7251c0b8e0e06b730  orangepi5_defconfig
+
+Use orangepi5_defconfig on this board-specific branch. The SD boot command
+is set in include/configs/evb_rk3588.h, a header shared with other targets.
